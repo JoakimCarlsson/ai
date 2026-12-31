@@ -2,6 +2,7 @@ package message
 
 import (
 	"encoding/json"
+	"reflect"
 	"testing"
 
 	"github.com/joakimcarlsson/ai/message"
@@ -461,6 +462,32 @@ func TestJSON_RoundTrip_MixedParts(t *testing.T) {
 	}
 	if len(decoded.ImageURLContent()) != 1 {
 		t.Error("expected 1 image")
+	}
+}
+
+func TestJSON_RoundTrip_PointerParts(t *testing.T) {
+	text := message.TextContent{Text: "hello"}
+	image := message.ImageURLContent{URL: "https://example.com/image"}
+	binary := message.BinaryContent{MIMEType: "image/png", Data: []byte{1, 2}}
+	call := message.ToolCall{ID: "tc_1", Name: "search", Input: `{}`}
+	result := message.ToolResult{ToolCallID: call.ID, Content: "ok"}
+	reasoning := message.ReasoningContent{ID: "r1", Text: "plan"}
+	var missing *message.ToolCall
+	original := message.NewMessage(message.Assistant, []message.ContentPart{
+		&text, &image, &binary, &call, missing, &result, &reasoning,
+	})
+
+	data, err := json.Marshal(original)
+	if err != nil {
+		t.Fatal(err)
+	}
+	var decoded message.Message
+	if err := json.Unmarshal(data, &decoded); err != nil {
+		t.Fatal(err)
+	}
+	want := []message.ContentPart{text, image, binary, call, result, reasoning}
+	if !reflect.DeepEqual(decoded.Parts, want) {
+		t.Errorf("decoded parts = %#v, want %#v", decoded.Parts, want)
 	}
 }
 

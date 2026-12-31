@@ -375,17 +375,17 @@ func (m Message) MarshalJSON() ([]byte, error) {
 	for _, part := range m.Parts {
 		var typeName string
 		switch part.(type) {
-		case TextContent:
+		case TextContent, *TextContent:
 			typeName = "text"
-		case ImageURLContent:
+		case ImageURLContent, *ImageURLContent:
 			typeName = "image_url"
-		case BinaryContent:
+		case BinaryContent, *BinaryContent:
 			typeName = "binary"
-		case ToolCall:
+		case ToolCall, *ToolCall:
 			typeName = "tool_call"
-		case ToolResult:
+		case ToolResult, *ToolResult:
 			typeName = "tool_result"
-		case ReasoningContent:
+		case ReasoningContent, *ReasoningContent:
 			typeName = "reasoning"
 		default:
 			typeName = "unknown"
@@ -394,6 +394,9 @@ func (m Message) MarshalJSON() ([]byte, error) {
 		data, err := json.Marshal(part)
 		if err != nil {
 			return nil, err
+		}
+		if string(data) == "null" {
+			typeName = "unknown"
 		}
 		parts = append(parts, contentPartWrapper{Type: typeName, Data: data})
 	}
