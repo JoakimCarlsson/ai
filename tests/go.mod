@@ -3,22 +3,22 @@ module github.com/joakimcarlsson/ai/tests
 go 1.26.0
 
 require (
-	github.com/joakimcarlsson/ai/agent v0.5.10
+	github.com/joakimcarlsson/ai/agent v0.5.11
 	github.com/joakimcarlsson/ai/fim v0.3.3
-	github.com/joakimcarlsson/ai/llm v0.8.2
-	github.com/joakimcarlsson/ai/memory v0.2.16
-	github.com/joakimcarlsson/ai/message v0.7.0
+	github.com/joakimcarlsson/ai/llm v0.8.3
+	github.com/joakimcarlsson/ai/memory v0.2.17
+	github.com/joakimcarlsson/ai/message v0.7.1
 	github.com/joakimcarlsson/ai/prompt v0.1.1
 	github.com/joakimcarlsson/ai/schema v0.2.2
-	github.com/joakimcarlsson/ai/session v0.1.9
+	github.com/joakimcarlsson/ai/session v0.1.10
 	github.com/joakimcarlsson/ai/stt v0.3.3
-	github.com/joakimcarlsson/ai/tokens v0.2.12
-	github.com/joakimcarlsson/ai/tokens/summarize v0.1.18
+	github.com/joakimcarlsson/ai/tokens v0.2.13
+	github.com/joakimcarlsson/ai/tokens/summarize v0.1.19
 	github.com/joakimcarlsson/ai/tool v0.1.6
 	github.com/joakimcarlsson/ai/tracing v0.2.4
 	github.com/joakimcarlsson/ai/tts v0.4.0
 	github.com/joakimcarlsson/ai/types v0.2.1
-	github.com/joakimcarlsson/ai/voice v0.2.17
+	github.com/joakimcarlsson/ai/voice v0.2.18
 	go.opentelemetry.io/otel v1.47.0
 	go.opentelemetry.io/otel/sdk v1.47.0
 	go.opentelemetry.io/otel/sdk/log v1.47.0
