@@ -4,9 +4,9 @@ go 1.26.0
 
 require (
 	github.com/anthropics/anthropic-sdk-go v1.84.0
-	github.com/joakimcarlsson/ai/batch v0.1.16
-	github.com/joakimcarlsson/ai/llm v0.8.2
-	github.com/joakimcarlsson/ai/message v0.7.0
+	github.com/joakimcarlsson/ai/batch v0.1.17
+	github.com/joakimcarlsson/ai/llm v0.8.3
+	github.com/joakimcarlsson/ai/message v0.7.1
 	github.com/joakimcarlsson/ai/tool v0.1.6
 )
 

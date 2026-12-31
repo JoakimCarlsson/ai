@@ -4,9 +4,9 @@ go 1.26.0
 
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azidentity v1.15.0
-	github.com/joakimcarlsson/ai/llm v0.8.2
-	github.com/joakimcarlsson/ai/llm/openai v0.16.2
-	github.com/joakimcarlsson/ai/message v0.7.0
+	github.com/joakimcarlsson/ai/llm v0.8.3
+	github.com/joakimcarlsson/ai/llm/openai v0.16.3
+	github.com/joakimcarlsson/ai/message v0.7.1
 	github.com/openai/openai-go/v3 v3.107.0
 )
 

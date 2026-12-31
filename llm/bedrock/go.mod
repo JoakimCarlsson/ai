@@ -3,9 +3,9 @@ module github.com/joakimcarlsson/ai/llm/bedrock
 go 1.26.0
 
 require (
-	github.com/joakimcarlsson/ai/llm v0.8.2
-	github.com/joakimcarlsson/ai/llm/anthropic v0.9.4
-	github.com/joakimcarlsson/ai/message v0.7.0
+	github.com/joakimcarlsson/ai/llm v0.8.3
+	github.com/joakimcarlsson/ai/llm/anthropic v0.9.5
+	github.com/joakimcarlsson/ai/message v0.7.1
 	github.com/joakimcarlsson/ai/schema v0.2.2
 	github.com/joakimcarlsson/ai/tool v0.1.6
 	github.com/joakimcarlsson/ai/types v0.2.1

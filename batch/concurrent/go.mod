@@ -3,9 +3,9 @@ module github.com/joakimcarlsson/ai/batch/concurrent
 go 1.26.0
 
 require (
-	github.com/joakimcarlsson/ai/batch v0.1.16
+	github.com/joakimcarlsson/ai/batch v0.1.17
 	github.com/joakimcarlsson/ai/embeddings v0.3.3
-	github.com/joakimcarlsson/ai/llm v0.8.2
+	github.com/joakimcarlsson/ai/llm v0.8.3
 )
 
 require (
@@ -16,7 +16,7 @@ require (
 	github.com/google/jsonschema-go v0.4.3 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.33.0 // indirect
-	github.com/joakimcarlsson/ai/message v0.7.0 // indirect
+	github.com/joakimcarlsson/ai/message v0.7.1 // indirect
 	github.com/joakimcarlsson/ai/schema v0.2.2 // indirect
 	github.com/joakimcarlsson/ai/tool v0.1.6 // indirect
 	github.com/joakimcarlsson/ai/tracing v0.2.4 // indirect

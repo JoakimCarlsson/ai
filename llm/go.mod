@@ -3,7 +3,7 @@ module github.com/joakimcarlsson/ai/llm
 go 1.26.0
 
 require (
-	github.com/joakimcarlsson/ai/message v0.7.0
+	github.com/joakimcarlsson/ai/message v0.7.1
 	github.com/joakimcarlsson/ai/schema v0.2.2
 	github.com/joakimcarlsson/ai/tool v0.1.6
 	github.com/joakimcarlsson/ai/tracing v0.2.4
